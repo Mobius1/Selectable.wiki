@@ -45,7 +45,9 @@ var items = document.querySelectorAll("li");
 selectable.select(items);
 ```
 
-## Using indexes
+---
+
+# Using indexes
 
 If selecting an item via an index, you must pass the index as the node would appear in the collection of selectable items, not the node's position relative to it's parent nodes children.
 
