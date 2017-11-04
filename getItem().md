@@ -6,7 +6,7 @@ The method accepts a single argument in the following forms:
 * `Number` - the index of the selectable element node. 
 * `Array` - an array of element node or indexes. You may also pass instances of `HTMLCollection` or `NodeList`.
 
-The method returns an `Object` of the following format:
+The method returns an `Object` or an `Array` of objects of the following format:
 
 ```javascript
 {
