@@ -1,9 +1,16 @@
 Selects an item.
 
+The method accepts a single argument in the follwing forms:
+
+* `HTMLElement` - the selectable element you want to select.
+* `Number` - the index of the selectable element. 
+* `Object` - a reference to the `item` stored in the `items` array.
 
 ```html
 <ul>
     <li class="ul-selectable"><li>
+    <li><li>
+    <li><li>
     <li class="ul-selectable"><li>
     <li class="ul-selectable"><li>
     <li class="ul-selectable"><li>
@@ -11,11 +18,15 @@ Selects an item.
 ```
 
 ```javascript
-var item = document.querySelectorAll("li")[1];
+var item = document.querySelectorAll("li")[3];
 
 selectable.select(item);
 
 //or
 
 selectable.select(1);
+
+// or
+var item = selectable.items[1];
+selectable.select(item);
 ```
