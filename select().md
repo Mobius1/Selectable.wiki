@@ -8,12 +8,12 @@ The method accepts a single argument in the follwing forms:
 
 ```html
 <ul>
-    <li class="ul-selectable"><li>
+    <li class="ul-selectable"><li> // index 0
     <li><li>
     <li><li>
-    <li class="ul-selectable"><li>
-    <li class="ul-selectable"><li>
-    <li class="ul-selectable"><li>
+    <li class="ul-selectable"><li> // index 1
+    <li class="ul-selectable"><li> // index 2
+    <li class="ul-selectable"><li> // index 3
 </ul>
 ```
 
