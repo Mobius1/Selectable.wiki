@@ -27,7 +27,7 @@ selectable.select(item);
 
 ## Using indexes
 
-If selecting an item via an index, you must pass the index as it would appear in the collection, not it's position relative to it's parent nodes children.
+If selecting an item via an index, you must pass the index as the node would appear in the collection of selectable items, not the node's position relative to it's parent nodes children.
 
 ```html
 <ul>
