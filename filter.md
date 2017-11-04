@@ -18,6 +18,6 @@ new Selectable({
 // or
 
 new Selectable({
-    filter: document.querySelector("li")
+    filter: document.querySelectorAll("li")
 });
 ``
