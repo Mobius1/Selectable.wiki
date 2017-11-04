@@ -1,0 +1,1 @@
+Returns an `Array` of selected items.
