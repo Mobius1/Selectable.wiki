@@ -1,4 +1,4 @@
-Removes an item or items from the instance and rendering then unselectable.
+Removes an item or items from the instance rendering then unselectable.
 
 You can add them back at any time with the [`add()`](https://github.com/Mobius1/Selectable/wiki/add()) method.
 
