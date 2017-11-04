@@ -40,6 +40,10 @@ selectable.select(item);
 var items = [0,1,2];
 selectable.select(items);
 
+// select all items with className "my-class"
+var items = document.getElementsByClassName("my-class");
+selectable.select(items);
+
 // select all list items
 var items = document.querySelectorAll("li");
 selectable.select(items);
