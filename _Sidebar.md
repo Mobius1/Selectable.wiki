@@ -1,5 +1,9 @@
 ## API
 
+### Options
+* [filter](https://github.com/Mobius1/Selectable/wiki/filter)
+
+### Public Methods
 * [destroy()](https://github.com/Mobius1/Selectable/wiki/destroy())
 * [init()](https://github.com/Mobius1/Selectable/wiki/init())
 * [disable()](https://github.com/Mobius1/Selectable/wiki/disable())
