@@ -9,8 +9,6 @@ The method accepts a single argument in the follwing forms:
 
 # Examples
 
-## Select the second item
-
 ```html
 <ul>
     <li class="ul-selectable"><li>
@@ -20,6 +18,8 @@ The method accepts a single argument in the follwing forms:
     ...
 </ul>
 ```
+
+## Select the second item
 
 ```javascript
 // as a node
