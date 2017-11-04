@@ -3,7 +3,7 @@ Selects an item.
 The method accepts a single argument in the follwing forms:
 
 * `HTMLElement` - the selectable element you want to select.
-* `Number` - the index of the selectable element. 
+* `Number` - the index of the selectable element (no it's index in the `parentNode`). 
 * `Object` - a reference to the `item` stored in the `items` array.
 
 ```html
