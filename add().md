@@ -1,5 +1,7 @@
 Adds a node to the instance making it selectable.
 
+A valid `HTMLElement` node or instance of `HTMLCollection` / `NodeList` must be passed as the first and only argument.
+
 # Examples
 
 ```html
