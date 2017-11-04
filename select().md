@@ -19,7 +19,6 @@ The method accepts a single argument in the follwing forms:
 
 ```javascript
 var item = document.querySelectorAll("li")[3];
-
 selectable.select(item);
 
 //or
