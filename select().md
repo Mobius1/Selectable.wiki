@@ -1,6 +1,6 @@
 Selects an item.
 
-The method accepts a single argument in the follwing forms:
+The method accepts a single argument in the following forms:
 
 * `HTMLElement` - the selectable element you want to select.
 * `Number` - the index of the selectable element (not it's index in the `parentNode`). 
