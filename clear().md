@@ -1,0 +1,1 @@
+Deselects all valid items.
