@@ -6,6 +6,29 @@ The method accepts a single argument in the follwing forms:
 * `Number` - the index of the selectable element (not it's index in the `parentNode`). 
 * `Object` - a reference to the `item` stored in the `items` array.
 
+```
+
+# Examples
+
+## Select the second item
+
+```javascript
+// as a node
+var item = document.querySelectorAll("li")[1];
+selectable.select(item);
+
+// as an index
+selectable.select(1);
+
+// as a reference to the item
+var item = selectable.items[1];
+selectable.select(item);
+```
+
+## Using indexes
+
+If selecting an item via an index, you must pass the index as it would appear in the collection, not it's position relative to it's parent nodes children.
+
 ```html
 <ul>
     <li class="ul-selectable"><li> // index 0
@@ -14,18 +37,16 @@ The method accepts a single argument in the follwing forms:
     <li class="ul-selectable"><li> // index 1
     <li class="ul-selectable"><li> // index 2
     <li class="ul-selectable"><li> // index 3
+    <li><li>
+    <li class="ul-selectable"><li> // index 4
 </ul>
-```
+
+### Select the first and second items
 
 ```javascript
-var item = document.querySelectorAll("li")[3];
-selectable.select(item);
+// incorrect
+selectable.select([0,3]);
 
-//or
-
-selectable.select(1);
-
-// or
-var item = selectable.items[1];
-selectable.select(item);
+// correct
+selectable.select([0,1]);
 ```
