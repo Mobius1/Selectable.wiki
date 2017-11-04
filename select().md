@@ -11,6 +11,15 @@ The method accepts a single argument in the follwing forms:
 
 ## Select the second item
 
+```html
+<ul>
+    <li class="ul-selectable"><li>
+    <li class="ul-selectable"><li>
+    <li class="ul-selectable"><li>
+    <li class="ul-selectable"><li>
+    ...
+</ul>
+
 ```javascript
 // as a node
 var item = document.querySelectorAll("li")[1];
@@ -22,6 +31,18 @@ selectable.select(1);
 // as a reference to the item
 var item = selectable.items[1];
 selectable.select(item);
+```
+
+## Selecting multiple items
+
+```javascript
+// Select the first 3 items via their indexes
+var items = [0,1,2];
+selectable.select(items);
+
+// select all list items
+var items = document.querySelectorAll("li");
+selectable.select(items);
 ```
 
 ## Using indexes
