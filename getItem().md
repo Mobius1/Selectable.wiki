@@ -10,11 +10,11 @@ and returns an `Object` of the following format:
 
 ```javascript
 {
-    node: HTMLElement,     // the element
-    rect: DOMRect,         // the element's bounding rects
+    node: HTMLElement,     // the element node
+    rect: DOMRect,         // the element node's bounding rects
     startselected:         // item was already selected on mousedown / touchstart
-    selected: Boolean,     // is the item currently selected
-    selecting: Boolean,    // is the item currently being selected
-    unselecting: Boolean   // is the item currently being deselected
+    selected: Boolean,     // item is currently selected
+    selecting: Boolean,    // item is currently being selected
+    unselecting: Boolean   // item is currently being deselected
 }
 ```
