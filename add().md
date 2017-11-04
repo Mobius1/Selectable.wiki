@@ -23,15 +23,4 @@ selectable.add(items);
 
 ```
 
-```html
-<ul id="list1">
-    <li class="ui-selectable"></li>
-    <li class="ui-selectable"></li>
-    ...
-</ul>
-<ul id="list2">
-    <li class="ui-selectable"></li>
-    <li class="ui-selectable"></li>
-    ...
-</ul>
-```
+### [See it action](https://codepen.io/Mobius1/pen/NwNYdg)
