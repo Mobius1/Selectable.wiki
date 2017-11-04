@@ -5,7 +5,7 @@ The method accepts a single argument in the follwing forms:
 * `HTMLElement` - the selectable element you want to select.
 * `Number` - the index of the selectable element (not it's index in the `parentNode`). 
 * `Object` - a reference to the `item` stored in the `items` array.
-
+* `Array` - an array of nodes, indexes or objects. You may also pass instances of `HTMLCollection` or `NodeList`.
 
 # Examples
 
