@@ -6,7 +6,6 @@ The method accepts a single argument in the follwing forms:
 * `Number` - the index of the selectable element (not it's index in the `parentNode`). 
 * `Object` - a reference to the `item` stored in the `items` array.
 
-```
 
 # Examples
 
