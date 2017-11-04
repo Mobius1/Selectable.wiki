@@ -39,6 +39,7 @@ If selecting an item via an index, you must pass the index as the node would app
     <li><li>
     <li class="ul-selectable"><li> // index 4
 </ul>
+```
 
 ### Select the first and second items
 
