@@ -1,2 +1,2 @@
-### Type `Mixed`
-### Default `".ui-selectable"`
+#### Type `Mixed`
+#### Default `".ui-selectable"`
