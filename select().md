@@ -19,6 +19,7 @@ The method accepts a single argument in the follwing forms:
     <li class="ul-selectable"><li>
     ...
 </ul>
+```
 
 ```javascript
 // as a node
