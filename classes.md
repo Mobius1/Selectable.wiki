@@ -16,8 +16,8 @@ Define the classNames used by the instance.
 ---
 
 * `container` - the container defined by the [`appendTo`](https://github.com/Mobius1/Selectable/wiki/appendto) option
-* `selectable` - the className used to mark items as selectable
-* `selected` - the className used for selected items
-* `selecting` - the className used when an item is highlighted for selection
-* `unselecting` - the className used when an item is highlighted for deselection
-* `lasso` - the className used for the lasso
+* `selectable` - the class name used to mark items as selectable
+* `selected` - the class name used for selected items
+* `selecting` - the class name used when an item is highlighted for selection
+* `unselecting` - the class name used when an item is highlighted for deselection
+* `lasso` - the class name used for the lasso
