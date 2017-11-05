@@ -2,6 +2,8 @@
 
 ### Options
 * [filter](https://github.com/Mobius1/Selectable/wiki/filter)
+* [appendTo](https://github.com/Mobius1/Selectable/wiki/appendto)
+* [tolerance](https://github.com/Mobius1/Selectable/wiki/tolerance)
 
 ### Public Methods
 * [destroy()](https://github.com/Mobius1/Selectable/wiki/destroy())
