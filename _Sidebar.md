@@ -8,6 +8,9 @@
 * [lasso](https://github.com/Mobius1/Selectable/wiki/lasso)
 * [classes](https://github.com/Mobius1/Selectable/wiki/classes)
 
+### Properties
+* [enabled](https://github.com/Mobius1/Selectable/wiki/enabled)
+
 ### Public Methods
 * [destroy()](https://github.com/Mobius1/Selectable/wiki/destroy())
 * [init()](https://github.com/Mobius1/Selectable/wiki/init())
