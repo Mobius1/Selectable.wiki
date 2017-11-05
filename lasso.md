@@ -8,7 +8,7 @@ Style the lasso. Must be an object of valid CSS properties and values.
 # Example
 
 ```javascript
-const selectable = new Selectable({
+new Selectable({
     lasso: {
         border: "2px dashed rgba(219, 10, 91, 1)",
         borderRadius: "20px",
