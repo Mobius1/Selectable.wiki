@@ -1,5 +1,4 @@
 #### Type `Object`
-#### Default `".ui-selectable"`
 
 Style the lasso. Must be an object of valid CSS properties and values. 
 
