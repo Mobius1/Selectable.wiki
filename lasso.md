@@ -17,4 +17,4 @@ new Selectable({
 });
 ```
 
-# [See it in action](https://codepen.io/Mobius1/pen/yPYzwq)
+## [See it in action](https://codepen.io/Mobius1/pen/yPYzwq)
