@@ -12,7 +12,6 @@
 * [config](https://github.com/Mobius1/Selectable/wiki/config)
 * [enabled](https://github.com/Mobius1/Selectable/wiki/enabled)
 * [container](https://github.com/Mobius1/Selectable/wiki/container)
-* [lasso](https://github.com/Mobius1/Selectable/wiki/lasso)
 * [items](https://github.com/Mobius1/Selectable/wiki/items)
 * [nodes](https://github.com/Mobius1/Selectable/wiki/nodes)
 
