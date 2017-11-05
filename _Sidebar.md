@@ -5,6 +5,8 @@
 * [appendTo](https://github.com/Mobius1/Selectable/wiki/appendto)
 * [tolerance](https://github.com/Mobius1/Selectable/wiki/tolerance)
 * [autoRefresh](https://github.com/Mobius1/Selectable/wiki/autorefresh)
+* [lasso](https://github.com/Mobius1/Selectable/wiki/lasso)
+* [classes](https://github.com/Mobius1/Selectable/wiki/classes)
 
 ### Public Methods
 * [destroy()](https://github.com/Mobius1/Selectable/wiki/destroy())
