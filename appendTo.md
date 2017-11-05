@@ -11,6 +11,8 @@ It's best to define the container as the closest parent to the items as possible
 
 ---
 
+# Examples
+
 ```javascript
 new Selectable({
     appendTo: "#container"
