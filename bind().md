@@ -1,0 +1,1 @@
+Bind instance event listeners.
