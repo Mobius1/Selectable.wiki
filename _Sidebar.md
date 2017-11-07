@@ -36,3 +36,4 @@
 * [getNodes()](https://github.com/Mobius1/Selectable/wiki/getNodes())
 * [getSelectedItems()](https://github.com/Mobius1/Selectable/wiki/getSelectedItems())
 * [getSelectedNodes()](https://github.com/Mobius1/Selectable/wiki/getSelectedNodes())
+* [setContainer()](https://github.com/Mobius1/Selectable/wiki/setContainer())
