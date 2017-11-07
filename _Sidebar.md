@@ -21,6 +21,8 @@
 * [init()](https://github.com/Mobius1/Selectable/wiki/init())
 * [disable()](https://github.com/Mobius1/Selectable/wiki/disable())
 * [enable()](https://github.com/Mobius1/Selectable/wiki/enable())
+* [bind()](https://github.com/Mobius1/Selectable/wiki/bind())
+* [unbind()](https://github.com/Mobius1/Selectable/wiki/unbind())
 * [update()](https://github.com/Mobius1/Selectable/wiki/update())
 * [recalculate()](https://github.com/Mobius1/Selectable/wiki/recalculate())
 * [select()](https://github.com/Mobius1/Selectable/wiki/select())
