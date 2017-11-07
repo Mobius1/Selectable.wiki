@@ -5,6 +5,7 @@
 * [appendTo](https://github.com/Mobius1/Selectable/wiki/appendto)
 * [tolerance](https://github.com/Mobius1/Selectable/wiki/tolerance)
 * [autoRefresh](https://github.com/Mobius1/Selectable/wiki/autorefresh)
+* [shiftDirection](https://github.com/Mobius1/Selectable/wiki/shiftdirection)
 * [lasso](https://github.com/Mobius1/Selectable/wiki/lasso)
 * [classes](https://github.com/Mobius1/Selectable/wiki/classes)
 
