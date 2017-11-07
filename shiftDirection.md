@@ -7,6 +7,6 @@ Normally, holding the `SHIFT` key whilst selecting an item will cause all items 
 
 You can reverse this behaviour by setting the `shiftDirection` option to `"reverse"`.
 
-This will cause all items *preceeding* that item up to the *previous* selected item (or the *first* item if there isn't one) to be selected.
+This will cause all items **preceeding** that item up to the *previous* selected item (or the *first* item if there isn't one) to be selected.
 
 ---
