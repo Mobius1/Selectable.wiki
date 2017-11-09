@@ -1,6 +1,6 @@
 Fires when an item is unselected.
 
-The callback has one paramater which returns a reference to the unselected item.
+The callback has one parameter which returns a reference to the unselected item.
 
 ```javascript
 selectable.on("selectable.unselect", function(item) {
