@@ -18,6 +18,8 @@ A full list of the default options can be found [here](https://github.com/Mobius
 * [filter](https://github.com/Mobius1/Selectable/wiki/filter)
 * [appendTo](https://github.com/Mobius1/Selectable/wiki/appendto)
 * [tolerance](https://github.com/Mobius1/Selectable/wiki/tolerance)
+* [throttle](https://github.com/Mobius1/Selectable/wiki/throttle)
+* [autoScroll](https://github.com/Mobius1/Selectable/wiki/autoScroll)
 * [autoRefresh](https://github.com/Mobius1/Selectable/wiki/autorefresh)
 * [shiftDirection](https://github.com/Mobius1/Selectable/wiki/shiftdirection)
 * [lasso](https://github.com/Mobius1/Selectable/wiki/lasso)
