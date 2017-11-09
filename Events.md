@@ -1,6 +1,6 @@
 Selectable fires a number of custom events that the end-user can listen for.
 
-To do so just call the [`on()`]() method and pass the event name and a callback as the first two arguments:
+To do so just call the [`on()`](https://github.com/Mobius1/Selectable/wiki/on()) method and pass the event name and a callback as the first two arguments:
 
 ```javascript
 const selectable = new Selectable(options);
@@ -13,7 +13,7 @@ const fn = function(/* params */) {
 selectable.on('selectable.XXXX', fn);
 ```
 
-Event listeners can be removed by calling the [`off()`]() method with the same arguments:
+Event listeners can be detached by calling the [`off()`](https://github.com/Mobius1/Selectable/wiki/off()) method with the same arguments:
 
 ```javascript
 selectable.off('selectable.XXXX', fn);
