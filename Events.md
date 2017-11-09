@@ -1,6 +1,6 @@
 Selectable fires a number of custom events that the end-user can listen for.
 
-To do so just call the [`on()`](https://github.com/Mobius1/Selectable/wiki/on()) method and pass the event name and a callback as the first two arguments:
+To do so the end-user can attach a number of custom event listeners using the [`on()`](https://github.com/Mobius1/Selectable/wiki/on()) method and pass the event name and a callback as the first two arguments:
 
 ```javascript
 const selectable = new Selectable(options);
