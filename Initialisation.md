@@ -1,6 +1,6 @@
 ### Default
 
-This will create a new instance and will add any element found in th DOM with the `"ui-selectable"` class name and make them selectable.
+This will create a new instance and add any element found in the DOM with the `"ui-selectable"` class name and make them selectable.
 
 ```javascript
 const selectable = new Selectable();
