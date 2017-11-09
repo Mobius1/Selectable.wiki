@@ -8,6 +8,7 @@ selectable.on("selectable.drag", function(coords) {
 });
 ```
 
+The `coords` param returns an `Object` of the following format:
 ```javascript
 {
     x1: Number, // the origin x offset
