@@ -1,3 +1,6 @@
+## Getting Started
+* [Initialisation](https://github.com/Mobius1/Selectable/wiki/Initialisation)
+
 ## API
 
 ### Options
