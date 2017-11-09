@@ -17,3 +17,22 @@ The `coords` param returns an `Object` of the following format:
     y2: Number, // the y offset from y1
 }
 ```
+
+```
+             |
+             |
+             y1
+             |
+             |
+             ▼
+---- x1 ----▶+---------------------------+
+             |                           |
+             |                           |
+             |                           |
+             |                           |
+             |                           |
+             |                           |
+             |                           |
+             |                           |
+             +---------------------------+
+```
