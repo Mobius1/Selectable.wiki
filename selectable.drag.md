@@ -1,6 +1,6 @@
 Fires on `mousemove` / `touchmove`.
 
-The callback has one paramater which returns the coordinates of the selection area (lasso) as an `Object`.
+The callback has one parameter which returns the coordinates of the selection area (lasso) as an `Object`.
 
 ```javascript
 selectable.on("selectable.drag", function(coords) {
@@ -8,7 +8,7 @@ selectable.on("selectable.drag", function(coords) {
 });
 ```
 
-The `coords` param returns an `Object` of the following format:
+The `coords` parameter returns an `Object` of the following format:
 ```javascript
 {
     x1: Number, // the origin x offset
