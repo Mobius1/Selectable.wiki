@@ -24,8 +24,6 @@ selectable.off('selectable.XXXX', fn);
 ## Event reference
 
 * [selectable.init](https://github.com/Mobius1/Selectable/wiki/selectable.init)
-* [selectable.enable](https://github.com/Mobius1/Selectable/wiki/selectable.enable)
-* [selectable.disable](https://github.com/Mobius1/Selectable/wiki/selectable.disable)
 * [selectable.start](https://github.com/Mobius1/Selectable/wiki/selectable.start)
 * [selectable.drag](https://github.com/Mobius1/Selectable/wiki/selectable.drag)
 * [selectable.end](https://github.com/Mobius1/Selectable/wiki/selectable.end)
