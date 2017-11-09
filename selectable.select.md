@@ -1,6 +1,6 @@
 Fires when an item is selected.
 
-The callback has one paramater which returns a reference to the selected item.
+The callback has one parameter which returns a reference to the selected item.
 
 ```javascript
 selectable.on("selectable.select", function(item) {
