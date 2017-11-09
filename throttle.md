@@ -1,5 +1,5 @@
-### Type `Number`
-### Default `50`
+#### Type `Number`
+#### Default `50`
 
 Sets the minimum interval in milliseconds to wait before another `resize` or `scroll` callback is invoked.
 
