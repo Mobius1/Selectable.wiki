@@ -16,6 +16,7 @@ const selectable = new Selectable({
 });
 
 // or
+
 const selectable = new Selectable({
    filter: document.querySelectorAll(".my-classname")
 });
