@@ -19,13 +19,9 @@ The `coords` param returns an `Object` of the following format:
 ```
 
 ```
-             |
-             |
-             y1
-             |
-             |
-             ▼
----- x1 ----▶+---------------------------+
+|---- x1 ----|
+
+             +---------------------------+
              |                           |
              |                           |
              |                           |
@@ -35,4 +31,6 @@ The `coords` param returns an `Object` of the following format:
              |                           |
              |                           |
              +---------------------------+
+
+|---- x2 ---------------------------------|
 ```
