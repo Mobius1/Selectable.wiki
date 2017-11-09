@@ -29,6 +29,8 @@ If your document doesn't have any selectable items yet, e.g. they're added dynam
 ```javascript
 const selectable = new Selectable();
 
+// items added to DOM
+
 // later
 selectable.add(items);
 ```
