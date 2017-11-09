@@ -29,13 +29,6 @@ This means that in order to remove a custom event listener from the instance, yo
 selectable.on('selectable.end', function(selected, unselected) {
     counter.innerHTML = selected.length;
 });
-
-// or
-
-
-selectable.on('selectable.end', function(selected, unselected) {
-    counter.innerHTML = selected.length;
-});
 ```
 
 ### Correct
