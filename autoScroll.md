@@ -17,6 +17,9 @@ const selectable = new Selectable({
 ```
 
 ### Disable
+
+To disable the feature just set the option to `false`.
+
 ```javascript
 const selectable = new Selectable({
     autoScroll: false
