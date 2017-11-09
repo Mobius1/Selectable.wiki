@@ -22,3 +22,12 @@ const selectable = new Selectable({
 ```
 
 ### No items
+
+If your document doesn't have any selectable items yet, e.g. they're added dynamically via an ajax call, then simply create a new instance as normal, then use the [`add()`]() method later when they're available:
+
+```javascript
+const selectable = new Selectable();
+
+// later
+selectable.add(items);
+```
