@@ -14,4 +14,11 @@ If you don't add the `"ui-selectable"` class name to your items then simply tell
 const selectable = new Selectable({
    filter: ".my-classname"
 });
+
+// or
+const selectable = new Selectable({
+   filter: document.querySelector(".my-classname")
+});
 ```
+
+### No items
