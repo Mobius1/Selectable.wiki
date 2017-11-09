@@ -1,5 +1,6 @@
 ## Getting Started
 * [Initialisation](https://github.com/Mobius1/Selectable/wiki/Initialisation)
+* [Options](https://github.com/Mobius1/Selectable/wiki/Options)
 * [Public Methods](https://github.com/Mobius1/Selectable/wiki/Public-Methods)
 * [Events](https://github.com/Mobius1/Selectable/wiki/events)
 
