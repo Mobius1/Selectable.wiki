@@ -5,16 +5,18 @@ To do so just call the [`on()`]() method and pass the event name and a callback 
 ```javascript
 const selectable = new Selectable(options);
 
+const fn = function(/* params */) {
+    //
+};
+
 // Listen for the 'selectable.XXXX' event
-selectable.on('selectable.XXXX', function(/* params */) {
-    // Do something when 'selectable.XXXX' fires
-});
+selectable.on('selectable.XXXX', fn);
 ```
 
-Event listeners can be removed by calling the [`off()`]() method with the name of the event:
+Event listeners can be removed by calling the [`off()`]() method with the same arguments:
 
 ```javascript
-selectable.off('selectable.XXXX');
+selectable.off('selectable.XXXX', fn);
 ```
 
 ---
