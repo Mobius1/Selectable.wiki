@@ -20,7 +20,9 @@ selectable.off('selectable.XXXX', fn);
 
 ---
 
-Both the [`on()`](https://github.com/Mobius1/Selectable/wiki/on()) and [`off()`](https://github.com/Mobius1/Selectable/wiki/off()) methods function the same as the native [`addEventListener`](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener) and [`addEventListener`](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener) respectively.
+Both the `on()` and `off()` methods function the same as the native [`addEventListener`](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener) and [`removeEventListener`](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/removeEventListener) methods respectively. 
+
+This means that in order to remove a custom event listener from the instance, you must pass the same callback reference to the `off()` method as you did to the `on()` method - anonymous functions cannot be removed.
 
 ---
 
