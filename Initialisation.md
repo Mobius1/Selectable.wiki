@@ -1,6 +1,6 @@
 ### Default
 
-This will create a new instance a search for any item that has the `"ui-selectable"` class name.
+This will create a new instance and will add any element with the `"ui-selectable"` class name.
 
 ```javascript
 const selectable = new Selectable();
