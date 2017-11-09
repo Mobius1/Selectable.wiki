@@ -24,13 +24,16 @@ Both the `on()` and `off()` methods function the same as the native [`addEventLi
 
 This means that in order to remove a custom event listener from the instance, you must pass the same [function expression](https://developer.mozilla.org/en-US/docs/web/JavaScript/Reference/Operators/function) to the `off()` method as you did to the `on()` method - [declared / anonymous functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function) cannot be removed.
 
+### Incorrect, cannot be detached
 ```javascript
-// incorrect, cannot be detached
+
 selectable.on('selectable.end', function(selected, unselected) {
     counter.innerHTML = selected.length;
 });
+```
 
-// correct, can be detached
+### Correct, can be detached
+```javascript
 const updateCounter = function(selected, unselected) {
     counter.innerHTML = selected.length;
 };
