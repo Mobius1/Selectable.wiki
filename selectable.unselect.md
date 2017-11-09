@@ -3,7 +3,7 @@ Fires when an item is unselected.
 The callback has one paramater which returns a reference to the unselected item.
 
 ```javascript
-selectable.on("selectable.select", function(item) {
+selectable.on("selectable.unselect", function(item) {
 
 });
 ```
