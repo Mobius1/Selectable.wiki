@@ -5,5 +5,5 @@ The callback has one paramater which returns a reference to the first item found
 ```javascript
 selectable.on("selectable.start", function(item) {
 
-};
+});
 ```
