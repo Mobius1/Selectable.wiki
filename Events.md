@@ -11,6 +11,12 @@ selectable.on('selectable.XXXX', function(/* params */) {
 });
 ```
 
+Event listeners can be removed by calling the [`on()`]() method with the name of the event:
+
+```javascript
+selectable.off('selectable.XXXX');
+```
+
 ---
 
 ## Event reference
