@@ -5,10 +5,6 @@ To do so the end-user can attach a number of custom event listeners using the [`
 ```javascript
 const selectable = new Selectable(options);
 
-const fn = function(/* params */) {
-    //
-};
-
 selectable.on('selectable.XXXX', fn);
 ```
 
