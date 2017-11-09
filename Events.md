@@ -9,7 +9,6 @@ const fn = function(/* params */) {
     //
 };
 
-// Listen for the 'selectable.XXXX' event
 selectable.on('selectable.XXXX', fn);
 ```
 
