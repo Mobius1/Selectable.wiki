@@ -15,3 +15,10 @@ const selectable = new Selectable({
     }
 });
 ```
+
+### Disable
+```javascript
+const selectable = new Selectable({
+    autoScroll: false
+});
+```
