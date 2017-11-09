@@ -22,7 +22,26 @@ selectable.off('selectable.XXXX', fn);
 
 Both the `on()` and `off()` methods function the same as the native [`addEventListener`](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener) and [`removeEventListener`](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/removeEventListener) methods respectively. 
 
-This means that in order to remove a custom event listener from the instance, you must pass the same callback reference to the `off()` method as you did to the `on()` method - anonymous functions cannot be removed.
+This means that in order to remove a custom event listener from the instance, you must pass the same [function expression](https://developer.mozilla.org/en-US/docs/web/JavaScript/Reference/Operators/function) to the `off()` method as you did to the `on()` method - anonymous or declared functions cannot be removed.
+
+```javascript
+// incorrect, cannot be detached
+selectable.on('selectable.end', function(selected, unselected) {
+    counter.innerHTML = selected.length;
+});
+
+// correct, can be detached
+const updateCounter = function(selected, unselected) {
+    counter.innerHTML = selected.length;
+};
+
+// attach the event listener
+selectable.on('selectable.end', updateCounter);
+
+// detach the event listener
+selectable.off('selectable.end', updateCounter);
+
+```
 
 ---
 
