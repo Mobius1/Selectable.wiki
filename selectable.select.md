@@ -3,7 +3,7 @@ Fires when an item is selected.
 The callback has one paramater which returns a reference to the selected item.
 
 ```javascript
-selectable.on("selectable.end", function(items) {
+selectable.on("selectable.select", function(item) {
 
 });
 ```
