@@ -41,3 +41,15 @@
 * [getSelectedItems()](https://github.com/Mobius1/Selectable/wiki/getSelectedItems())
 * [getSelectedNodes()](https://github.com/Mobius1/Selectable/wiki/getSelectedNodes())
 * [setContainer()](https://github.com/Mobius1/Selectable/wiki/setContainer())
+
+### Events
+* [selectable.init](https://github.com/Mobius1/Selectable/wiki/selectable.init)
+* [selectable.enable](https://github.com/Mobius1/Selectable/wiki/selectable.enable)
+* [selectable.disable](https://github.com/Mobius1/Selectable/wiki/selectable.disable)
+* [selectable.start](https://github.com/Mobius1/Selectable/wiki/selectable.start)
+* [selectable.drag](https://github.com/Mobius1/Selectable/wiki/selectable.drag)
+* [selectable.end](https://github.com/Mobius1/Selectable/wiki/selectable.end)
+* [selectable.select](https://github.com/Mobius1/Selectable/wiki/selectable.select)
+* [selectable.unselect](https://github.com/Mobius1/Selectable/wiki/selectable.unselect)
+* [selectable.update](https://github.com/Mobius1/Selectable/wiki/selectable.update)
+* [selectable.recalculate](https://github.com/Mobius1/Selectable/wiki/selectable.recalculate)
