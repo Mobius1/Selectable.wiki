@@ -5,8 +5,6 @@ Allows toggling of the item state.
 
 If an item is selected clicking the item will unselect it and vice versa.
 
-## [Demo](https://codepen.io/Mobius1/full/jamBzV/)
-
 ```javascript
 const selectable = new Selectable({
     toggle: true
@@ -20,3 +18,7 @@ const selectable = new Selectable({
     toggle: "drag"
 });
 ```
+
+---
+
+## [Demo](https://codepen.io/Mobius1/full/jamBzV/)
