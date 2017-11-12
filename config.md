@@ -2,7 +2,8 @@
 #### Default: 
 ```javascript
 {
-    multiple: true,
+    toggle: false,
+    dragToggle: false,
     autoRefresh: true,
 
     throttle: 50,
