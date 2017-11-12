@@ -3,7 +3,6 @@
 ```javascript
 {
     toggle: false,
-    dragToggle: false,
     autoRefresh: true,
 
     throttle: 50,
