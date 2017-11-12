@@ -21,4 +21,4 @@ const selectable = new Selectable({
 
 ---
 
-## [Demo](https://codepen.io/Mobius1/full/jamBzV/)
+## [Demo with toggle](https://codepen.io/Mobius1/full/jamBzV/)
