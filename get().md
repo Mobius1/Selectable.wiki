@@ -38,7 +38,13 @@ const selectable = new Selectable({
     filter: ".item"
 });
 
-var item = document.querySelectorAll(".item")[2];
+// get the first item
+const item = document.querySelector(".item");
 
 selectable.get(item);
+
+// or all of them
+const items = document.querySelectorAll(".item");
+
+selectable.get(items);
 ```
