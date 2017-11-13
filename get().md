@@ -39,7 +39,7 @@ const selectable = new Selectable({
 });
 
 // get the first item
-const item = document.querySelector(".item");
+const item = document.getElementsByClassName("item")[1];
 
 selectable.get(item);
 
