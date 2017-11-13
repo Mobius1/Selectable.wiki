@@ -18,3 +18,27 @@ The method returns an `Object` or an `Array` of objects of the following format:
     unselecting: Boolean      // item is currently being deselected
 }
 ```
+
+---
+
+## Example
+
+```html
+<ul>
+    <li class="item ui-selected"></li>
+    <li class="item ui-selected"></li>
+    <li class="item ui-selected"></li>
+    <li class="item ui-selected"></li>
+    ...
+</ul>
+```
+
+```javascript
+const selectable = new Selectable({
+    filter: ".item"
+});
+
+var item = document.querySelectorAll(".item")[2];
+
+selectable.get(item);
+```
