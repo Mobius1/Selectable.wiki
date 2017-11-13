@@ -38,7 +38,7 @@ const selectable = new Selectable({
     filter: ".item"
 });
 
-// get the first item
+// get the second item
 const item = document.getElementsByClassName("item")[1];
 
 selectable.get(item);
