@@ -10,11 +10,11 @@ The method returns an `Object` or an `Array` of objects of the following format:
 
 ```javascript
 {
-    node: HTMLElement,     // the element node
-    rect: DOMRect,         // the element node's bounding rects
-    startselected: Boolean        // item was already selected on mousedown / touchstart
-    selected: Boolean,     // item is currently selected
-    selecting: Boolean,    // item is currently being selected
-    unselecting: Boolean   // item is currently being deselected
+    node: HTMLElement,        // the element node
+    rect: DOMRect,            // the element node's bounding rects
+    startselected: Boolean    // item was already selected on mousedown / touchstart
+    selected: Boolean,        // item is currently selected
+    selecting: Boolean,       // item is currently being selected
+    unselecting: Boolean      // item is currently being deselected
 }
 ```
