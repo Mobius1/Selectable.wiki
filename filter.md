@@ -10,7 +10,7 @@ By default an instance will search for elements with the `".ui-selectable"` clas
 One of the following can be passed as a filter:
 
 * `String` - a CSS3 selector string
-* `Array` - and array of nodes or an instance of `HTMLCollection` / `NodeList`
+* `Array` - an array of nodes or an instance of `HTMLCollection` / `NodeList`
 
 ---
 
