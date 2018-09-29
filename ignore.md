@@ -29,6 +29,7 @@ Allow only `span` elements and elements with the `.clickable` className.
 
 ```javascript
 new Selectable({
+    filter: ".item",
     ignore: [".clickable", "span"]
 });
 ```
