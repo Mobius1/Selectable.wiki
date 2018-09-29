@@ -9,6 +9,8 @@ Define descendants of selectable elements that can be clicked. Can be a CSS3 sel
 
 Allow only `span` elements and elements with the `.clickable` className.
 
+## [Live Demonstration](https://s.codepen.io/Mobius1/debug/pVgJQz)
+
 ```html
 <ul>
     <li class="item">
@@ -30,5 +32,3 @@ new Selectable({
     ignore: [".clickable", "span"]
 });
 ```
-
-## [DEMO](https://s.codepen.io/Mobius1/debug/pVgJQz)
