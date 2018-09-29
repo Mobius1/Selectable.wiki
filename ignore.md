@@ -7,6 +7,8 @@ Define descendants of selectable elements that can be clicked. Can be a CSS3 sel
 
 # Examples
 
+Allow only `span` elements and elements with the `.clickable` className.
+
 ```html
 <ul>
     <li class="item">
