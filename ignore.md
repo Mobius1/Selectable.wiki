@@ -30,3 +30,5 @@ new Selectable({
     ignore: [".clickable", "span"]
 });
 ```
+
+## [DEMO](https://s.codepen.io/Mobius1/debug/pVgJQz)
