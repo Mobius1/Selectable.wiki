@@ -10,6 +10,7 @@
 * [filter](https://github.com/Mobius1/Selectable/wiki/filter)
 * [appendTo](https://github.com/Mobius1/Selectable/wiki/appendto)
 * [tolerance](https://github.com/Mobius1/Selectable/wiki/tolerance)
+* [ignore](https://github.com/Mobius1/Selectable/wiki/ignore)
 * [toggle](https://github.com/Mobius1/Selectable/wiki/toggle)
 * [throttle](https://github.com/Mobius1/Selectable/wiki/throttle)
 * [autoScroll](https://github.com/Mobius1/Selectable/wiki/autoScroll)
