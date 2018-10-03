@@ -22,14 +22,14 @@ This means that in order to remove a custom event listener from the instance, yo
 
 ### Incorrect
 ```javascript
-selectable.on('selectable.end', function(e, selected, unselected) {
+selectable.on('selectable.end', (e, selected, unselected) => {
     counter.innerHTML = selected.length;
 });
 ```
 
 ### Correct
 ```javascript
-const updateCounter =(e, selected, unselected) => {
+const updateCounter = (e, selected, unselected) => {
     counter.innerHTML = selected.length;
 };
 
