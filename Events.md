@@ -29,7 +29,7 @@ selectable.on('selectable.end', function(e, selected, unselected) {
 
 ### Correct
 ```javascript
-const updateCounter = function(e, selected, unselected) {
+const updateCounter =(e, selected, unselected) => {
     counter.innerHTML = selected.length;
 };
 
