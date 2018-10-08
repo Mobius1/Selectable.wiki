@@ -57,4 +57,4 @@
 * [selectable.select](https://github.com/Mobius1/Selectable/wiki/selectable.select)
 * [selectable.unselect](https://github.com/Mobius1/Selectable/wiki/selectable.unselect)
 * [selectable.update](https://github.com/Mobius1/Selectable/wiki/selectable.update)
-* [selectable.recalculate](https://github.com/Mobius1/Selectable/wiki/selectable.recalculate) [Deprecated]
+* [selectable.recalculate](https://github.com/Mobius1/Selectable/wiki/selectable.recalculate)
