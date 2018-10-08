@@ -15,7 +15,6 @@
 * [throttle](https://github.com/Mobius1/Selectable/wiki/throttle)
 * [autoScroll](https://github.com/Mobius1/Selectable/wiki/autoScroll)
 * [autoRefresh](https://github.com/Mobius1/Selectable/wiki/autorefresh)
-* [shiftDirection](https://github.com/Mobius1/Selectable/wiki/shiftdirection)
 * [lasso](https://github.com/Mobius1/Selectable/wiki/lasso)
 * [classes](https://github.com/Mobius1/Selectable/wiki/classes)
 
