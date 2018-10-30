@@ -4,7 +4,7 @@ Enables auto-scrolling when dragging in an scrollable container.
 
 The option has two properties:
 
-* `threshold` - the number of pixels from the edge of the container before auto-scrolling is started. Defaults to `40`. A negeative value will trigger autoscroll when the mouse/pointer is outside the container by the defined amount.
+* `threshold` - the number of pixels from the edge of the container before auto-scrolling is started. Defaults to `40`. A negative value will trigger autoscroll when the mouse/pointer is outside the container by the defined amount.
 * `increment` - the amount in pixels to scroll the container. Defaults to `20` - e.g, a value of `-50` will cause autoscrolling to start when the mouse/pointer is 50 pixels above / below the container.
 
 ```javascript
