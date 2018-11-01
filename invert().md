@@ -1,0 +1,1 @@
+Inverts the current selection.
