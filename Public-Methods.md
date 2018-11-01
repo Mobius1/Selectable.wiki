@@ -23,6 +23,7 @@ selectable.methodName();
 * [select()](https://github.com/Mobius1/Selectable/wiki/select())
 * [unselect()](https://github.com/Mobius1/Selectable/wiki/unselect())
 * [selectAll()](https://github.com/Mobius1/Selectable/wiki/selectAll())
+* [invert()](https://github.com/Mobius1/Selectable/wiki/invert())
 * [clear()](https://github.com/Mobius1/Selectable/wiki/clear())
 * [get()](https://github.com/Mobius1/Selectable/wiki/get())
 * [add()](https://github.com/Mobius1/Selectable/wiki/add())
