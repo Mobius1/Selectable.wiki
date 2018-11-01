@@ -1,6 +1,6 @@
 #### Type `Object`
 
-Enables auto-scrolling when dragging in an scrollable container.
+Enables auto-scrolling when dragging in a scrollable container.
 
 The option has two properties:
 
