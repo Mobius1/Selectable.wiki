@@ -1,6 +1,6 @@
 #### Type `Object`
 
-Enables auto-scrolling when dragging in a scrollable container.
+Enables auto-scrolling of the page or scrolling parent.
 
 The option has two properties:
 
